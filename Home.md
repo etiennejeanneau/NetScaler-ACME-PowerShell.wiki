@@ -12,6 +12,8 @@ It relies on the following libraries:
 - Netscaler-configuration to talk to NetScaler over the REST API. Project page: [https://github.com/santiagocardenas/netscaler-configuration](https://github.com/santiagocardenas/netscaler-configuration)
 - Write-Log to write useful logs (hopefully!). Source: [https://gallery.technet.microsoft.com/scriptcenter/Write-Log-PowerShell-999c32d0](https://gallery.technet.microsoft.com/scriptcenter/Write-Log-PowerShell-999c32d0)
 
+I was inspired by Ryan Butler and his article: [https://techdrabble.com/citrix/18-letsencrypt-san-certificate-with-citrix-netscaler-take-2](https://techdrabble.com/citrix/18-letsencrypt-san-certificate-with-citrix-netscaler-take-2).
+
 Feel free to contribute!
 
 ## Setup (How-To)
@@ -60,3 +62,4 @@ The following variables should be adjusted:
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_51_38-Citrix%20NetScaler%20VPX%20-%20Configuration2.png)
 16. You can check your SSL certificate on your NetScaler in Traffic Management > SSL > SSL Certificate > Server Certificates. Use it as you like!
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_55_52-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+17. Automate the script launch with your favorite scheduler (Windows task scheduler for example).
