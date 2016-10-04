@@ -31,6 +31,32 @@ Feel free to contribute!
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_59_09-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
 8. Create a new responder policy and name it as you like. The action is the on you just created and the expression field should be set to: `HTTP.REQ.IS_VALID`
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_01_13-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+**These responder action and policy will be used to redirect the traffic coming on HTTP over to HTTPS.**
 9. In the menu Traffic Management > Load Balancing, create a new service  and  name it "always up". The IP address should be set to "127.0.0.1", the protocol is "HTTP" and the port "80".
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_07_44-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
-10. 
+10. Create a new Load Balancing Virtual Server and  name it as you like. The IP address should correspond to the one of your domain you want to get the certificate on. The protocol is "HTTP" and the port is "80".
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_09_44-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+11. Bind the "always up" service to your LB vServer.
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_11_51-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+12. Bind your two responder policies in the following order: the Let's Encrypt policy should be higher priority (i.e. lower priority number) than the HTTP redirection policy.
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_26_59-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+13. Now, head over to your Windows box, open a Powershell prompt and type the following:
+ * `$password = read-host -prompt "Enter your Password"` Press Enter, type your NetScaler password and press Enter
+ * `$secure = ConvertTo-SecureString $password -force -asPlainText | ConvertFrom-SecureString` Press Enter
+ * `$secure | out-file c:\temp\securepassword.txt` Press Enter.
+The file c:\temp\securepassword.txt holds your encrypted password (it's better than clear text password but still not secure!).
+14. Edit the Powershell script named "automatic-cert-update.ps1" in a text editor and change the variables to match your environment. Save your changes.
+The following variables should be adjusted:
+ * `$nsip` : IP address of your NetScaler (NSIP)
+ * `$nsuser` : Admin user of your NetScaler
+ * `$nspwd` : Encrypted admin password of your NetScaler
+ * `$responderhtmlpagename` : name of your Let's Encrypt responder HTML page
+ * `$certkey` : the name you want to give to your certificate on the NetScaler
+ * `$email` : your email address in case Let's Encrypt staff needs to contact you
+ * `$domainname` : your domain name
+ * `$certpath` : the location where the certificates and the logfile will be stored on the Windows box
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_31_12-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+15. Run the script! Check the output or the log file.
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_51_38-Citrix%20NetScaler%20VPX%20-%20Configuration2.png)
+16. You can check your SSL certificate on your NetScaler in Traffic Management > SSL > SSL Certificate > Server Certificates
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_55_52-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
