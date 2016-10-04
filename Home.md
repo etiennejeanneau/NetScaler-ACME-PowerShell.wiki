@@ -15,3 +15,11 @@ It relies on the following libraries:
 Feel free to contribute!
 
 ## Setup (How-To)
+
+1. Sync the script and its dependencies to your Windows box.
+2. Setup your Netscaler appliance basic settings (NSIP,etc...)
+3. On your NetScaler, create a responder HTML page. Name it as you like and select "Import From Text".
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_36_34-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+4. Fill any text, this will get updated later on by the script.
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_37_04-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+5. 
