@@ -58,5 +58,5 @@ The following variables should be adjusted:
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_31_12-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
 15. Run the script! Check the output or the log file.
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_51_38-Citrix%20NetScaler%20VPX%20-%20Configuration2.png)
-16. You can check your SSL certificate on your NetScaler in Traffic Management > SSL > SSL Certificate > Server Certificates
+16. You can check your SSL certificate on your NetScaler in Traffic Management > SSL > SSL Certificate > Server Certificates. Use it as you like!
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2016_55_52-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
