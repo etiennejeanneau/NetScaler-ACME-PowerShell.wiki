@@ -22,4 +22,8 @@ Feel free to contribute!
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_36_34-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
 4. Fill any text, this will get updated later on by the script.
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_37_04-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
-5. 
+5. Create a responder action and name it as you like. The type is "Respond with HTML page, response code status is "200" and the page is the one you just created.
+![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_54_19-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
+6. Create a responder policy and name it as you like. Select the action you just created and fill the expression field ith the following: `HTTP.REQ.URL.CONTAINS("well-known/acme-challenge/")`
+
+7.
