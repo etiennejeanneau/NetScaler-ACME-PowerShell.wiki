@@ -12,7 +12,7 @@ It relies on the following libraries:
 - Netscaler-configuration to talk to NetScaler over the REST API. Project page: [https://github.com/santiagocardenas/netscaler-configuration](https://github.com/santiagocardenas/netscaler-configuration)
 - Write-Log to write useful logs (hopefully!). Source: [https://gallery.technet.microsoft.com/scriptcenter/Write-Log-PowerShell-999c32d0](https://gallery.technet.microsoft.com/scriptcenter/Write-Log-PowerShell-999c32d0)
 
-I was inspired by Ryan Butler and his article: [https://techdrabble.com/citrix/18-letsencrypt-san-certificate-with-citrix-netscaler-take-2](https://techdrabble.com/citrix/18-letsencrypt-san-certificate-with-citrix-netscaler-take-2).
+Inspired by Ryan Butler's article: [https://techdrabble.com/citrix/18-letsencrypt-san-certificate-with-citrix-netscaler-take-2](https://techdrabble.com/citrix/18-letsencrypt-san-certificate-with-citrix-netscaler-take-2).
 
 Feel free to contribute!
 
