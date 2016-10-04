@@ -1,7 +1,7 @@
 # Welcome to the NetScaler-ACME-PowerShell wiki!
 
 ## Introduction
-THIS SCRIPT HAS NOT BEEN TESTED ON A PRODUCTION ENVIRONMENT, USE IT AT YOUR OWN RISKS!
+THIS SCRIPT HAS NOT BEEN TESTED ON A PRODUCTION ENVIRONMENT, USE IT AT YOUR OWN RISK!
 
 This script helps automate Let's Encrypt certificate requests and renewal for Citrix NetScaler deployments.
 
