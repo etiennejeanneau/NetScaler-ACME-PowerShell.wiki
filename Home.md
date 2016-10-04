@@ -26,7 +26,5 @@ Feel free to contribute!
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2015_54_19-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
 6. Create a responder policy and name it as you like. Select the action you just created and fill the expression field ith the following: `HTTP.REQ.URL.CONTAINS("well-known/acme-challenge/")`
 ![](https://github.com/etiennejeanneau/NetScaler-ACME-PowerShell/blob/master/screenshots/2016-10-04%2019_24_59-Citrix%20NetScaler%20VPX%20-%20Configuration.png)
-
-These responder page, action and policy will be used to reply to the HTTP challenge requested by Let's Encrypt ACME API.
-
+**These responder page, action and policy will be used to reply to the HTTP challenge requested by Let's Encrypt ACME API.**
 7. 
